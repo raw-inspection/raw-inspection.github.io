@@ -41,7 +41,7 @@
 .result.success,.result.error{border:0;color:#25323a}
 .result-card{width:100%;min-height:560px;background:#fff;padding:34px 18px 48px;text-align:center}
 .result-card-logo{display:block;width:205px;max-width:70%;height:auto;max-height:85px;object-fit:contain;margin:0 auto 36px}
-.result-card-photo{display:block;width:160px;height:200px;object-fit:contain;object-position:center;margin:0 auto 48px}
+.result-card-photo{display:block;width:160px;height:160px;object-fit:cover;object-position:center;border-radius:50%;margin:0 auto 48px}
 .result-card h2{font-size:34px;line-height:1.2;color:#1b3039;margin:0 0 32px;font-weight:800}
 .result-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 10px;align-items:start}
 .result-field{min-width:0;text-align:center}
@@ -53,7 +53,7 @@
  .result{padding:14px 8px}
  .result-card{padding:26px 8px 36px;min-height:0}
  .result-card-logo{width:175px;margin-bottom:28px}
- .result-card-photo{width:135px;height:170px;margin-bottom:34px}
+ .result-card-photo{width:135px;height:135px;object-fit:cover;border-radius:50%;margin-bottom:34px}
  .result-card h2{font-size:27px;margin-bottom:26px}
  .result-grid{gap:26px 5px}
  .result-field strong,.result-field span{font-size:15px;line-height:1.55}
